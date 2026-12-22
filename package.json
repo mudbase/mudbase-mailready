@@ -1,0 +1,11 @@
+{
+  "name": "mudbase-mailready",
+  "version": "0.1.0",
+  "description": "Checks whether a domain is set up so its email reaches the inbox: SPF, DKIM, DMARC and MX, explained in plain words.",
+  "bin": { "mailready": "bin/mailready.js" },
+  "main": "lib/check.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "keywords": ["email", "deliverability", "spf", "dkim", "dmarc", "dns"]
+}
